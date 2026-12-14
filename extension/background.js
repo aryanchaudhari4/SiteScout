@@ -1,5 +1,6 @@
 "use strict";
 
+// const BACKEND_BASE_URL = "http://127.0.0.1:8000";
 const BACKEND_BASE_URL = "https://sitescout-backend-9duz.onrender.com";
 const BACKEND_ENDPOINTS = [
   `${BACKEND_BASE_URL}/chat`
